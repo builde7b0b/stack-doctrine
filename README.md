@@ -259,6 +259,8 @@ For AI-assisted work, point your coding agent at [`docs/AGENTS.MD`](docs/AGENTS.
 
 ## License and citation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25665755.svg)](https://doi.org/10.5281/zenodo.25665755)
+
 MIT, see [`LICENSE`](LICENSE). To cite this work, use [`CITATION.cff`](CITATION.cff) or the "Cite this repository" button on GitHub. The banner embeds subsets of the Major Mono Display and JetBrains Mono fonts, which keep their own [SIL Open Font License](https://openfontlicense.org).
 
 <p align="center"><sub>⟁ end of transmission · builde7b0b</sub></p>
