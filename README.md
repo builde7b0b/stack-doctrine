@@ -153,7 +153,7 @@ curl localhost:3001/health   # {"status":"ok"}
 > - `npm run typecheck` exits 0 but checks nothing: no workspace defines a `typecheck` script and there is no `tsconfig.json`.
 > - The API port is hardcoded to `3001` in `apps/api/src/index.js`; there is no `PORT` variable.
 > - `apps/web/src/lib/supabase.ts` and `apps/api/src/supabase.js` import `@supabase/supabase-js`, but only `@stack/supabase` declares it; it resolves today through workspace hoisting. Neither client file is imported by the running app or API yet.
-> - There is no `.gitignore`, so `node_modules/`, `apps/web/dist/` and `package-lock.json` show up as untracked after install. No tests, lint or license file are present.
+> - There is no `.gitignore`, so `node_modules/`, `apps/web/dist/` and `package-lock.json` show up as untracked after install. No tests or lint step are present.
 
 <p align="center"><img src="docs/assets/readme/divider.svg" width="100%" alt=""></p>
 
@@ -256,5 +256,9 @@ For AI-assisted work, point your coding agent at [`docs/AGENTS.MD`](docs/AGENTS.
 - an internal playbook repo
 - a public engineering standard repo
 - or a template monorepo with `/apps/web`, `/apps/api`, and `/packages/*` (the skeleton above is the start of this)
+
+## License and citation
+
+MIT, see [`LICENSE`](LICENSE). To cite this work, use [`CITATION.cff`](CITATION.cff) or the "Cite this repository" button on GitHub. The banner embeds subsets of the Major Mono Display and JetBrains Mono fonts, which keep their own [SIL Open Font License](https://openfontlicense.org).
 
 <p align="center"><sub>⟁ end of transmission · builde7b0b</sub></p>

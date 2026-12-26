@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this standard or its skeleton, please cite it as below."
+title: "stack-doctrine: Tech Stack Standard"
+type: software
+abstract: >-
+  An opinionated engineering standard for a web product stack (Netlify for
+  static hosting, Supabase for data and auth, Railway for backend services),
+  with a decision matrix, build rules, a pull request checklist, rules for AI
+  coding agents, and a minimal Vite, React, TypeScript and Express
+  npm-workspaces skeleton that follows it.
+authors:
+  - given-names: "Eugene"
+    family-names: "Brown"
+    name-suffix: "Jr."
+    alias: "builde7b0b"
+version: "0.1.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/builde7b0b/stack-doctrine"
+keywords:
+  - monorepo
+  - netlify
+  - railway
+  - react
+  - supabase
+  - typescript
+  - vite

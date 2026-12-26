@@ -1,0 +1,23 @@
+{
+  "upload_type": "software",
+  "title": "stack-doctrine: Tech Stack Standard",
+  "creators": [
+    {
+      "name": "Brown Jr., Eugene"
+    }
+  ],
+  "description": "An opinionated engineering standard for a web product stack (Netlify for static hosting, Supabase for data and auth, Railway for backend services), with a decision matrix, build rules, a pull request checklist, rules for AI coding agents, and a minimal Vite, React, TypeScript and Express npm-workspaces skeleton that follows it.",
+  "version": "0.1.0",
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "monorepo",
+    "netlify",
+    "railway",
+    "react",
+    "supabase",
+    "typescript",
+    "vite"
+  ]
+}
